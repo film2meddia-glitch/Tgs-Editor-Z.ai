@@ -1,0 +1,24 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // User profile and subcollections
+    match /users/{userId} {
+      allow read, write: if true;
+      
+      match /projects/{projectId} {
+        allow read, write: if true;
+      }
+    }
+
+    // Transaction audit logs
+    match /transactions/{transactionId} {
+      allow read, write: if true;
+    }
+    
+    // Default fallback
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Z.aiساخت استیکر متحرک و ایموجی پرمیوم",
+  "description": "Create and edit Telegram animated stickers in .tgs format with this easy-to-use online editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
